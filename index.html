@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Profile - Tyler Clark</title>
+        <script src="script.js" defer></script>
+        <link rel="icon" type="image/jpg" src="./images/Beach_Icon.jpg">
+        <link rel="stylesheet" type="text/css" href="styles.css">
+    </head>
+
+<body>
+
+    <header>
+        <h1>Tyler Clark</h1>
+        <h2><em>Aspiring Web Developer</em></h2>
+    </header>
+
+    <main>
+        
+        <section class="main" id="aboutMe">
+            <img id="profile-pic" src="./images/Beach.jpg" alt="Profile picture of Tyler Clark.">
+            <div id="aboutMe__text">
+                <h2>About Me</h2>
+                <p>I grew up in Pana, Illinois and went to college at Eastern Illinois University.
+                I taught music in public schools for 4 years—band, guitar, and music theory for 3 years, and choir
+                and music appreciation for 1. I now study software development and live in St. Louis with my wife, Sara,
+                and our two cats, Milo and Henry.</p>
+            </div>
+        </section>
+
+        <section class="main" id="skills">
+            <h2 id="skills__header">Skills</h2>
+            <div id="skills__body">
+                <ul id="skills__body__list">
+                    <h3>Languages:</h3>
+                    <li>Javascript</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+
+                <table id="skills__body__table" border="1">
+                    <tr>
+                        <th>Skill</th>
+                        <th>Proficiency</th>
+                    </tr>
+                    <tr>
+                        <td>Building websites</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Writing logic using Javascript</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Navigating VS Code</td>
+                        <td>Beginner</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <form action="/action_page.php" method="POST">
+                <fieldset>
+                    <legend id="contact-heading">Contact Me:</legend>
+
+                    <label for="name">*Full name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required><br><br>
+
+                    <label for="phone">*Phone Number:</label><br>
+                    <input type="text" id="phone" name="phone" placeholder="123-456-7890" required><br><br>
+
+                    <label for="email">*Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@email.com" required><br><br>
+
+                    <legend>Preferred Contact Method(s):</legend>
+                    <label for="email-pref">
+                    <input type="checkbox" id="email-pref" name="contact-pref" value="email">Email</label>
+
+                    <label for="text-pref">
+                    <input type="checkbox" id="text-pref" name="tecontactxt-pref" value="text">Text</label>
+                    
+                    <label for="call-pref">
+                    <input type="checkbox" id="call-pref" name="contact-pref" value="call">Call</label>
+                    <br><br>
+                    
+                    <label for="subject">*Subject:</label><br>
+                    <input type="text" id="subject" name="subject" placeholder="Subject" required><br><br>
+
+                    <label for="message">*Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="30" placeholder="Write your message here" required></textarea>
+                    <br><br>
+
+                    <input type="submit" class="button" value="Submit">
+                </fieldset>
+            </form> 
+        </section>
+    </main>
+
+    <footer>
+        <h3>
+            <a href="https://github.com/Tylerkc95"> Tylerkc95</a> on Github
+    </footer>
+</body>
+</html>
